@@ -38,7 +38,7 @@ for i in ipairs(recipe_list) do
 	local ingredient = recipe_list[i][2]
 
 	core.register_craft({
-		output = "abritorch:torch_" .. colour .. " 4",
+		output = abritorch.get_torch_stack(colour, 4):to_string(),
 		recipe = {
 			{ "default:torch", "", "default:torch" },
 			{ "", modname .. ":" .. ingredient, "" },
