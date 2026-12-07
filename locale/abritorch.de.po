@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-28 18:15-0500\n"
-"PO-Revision-Date: 2026-12-07 05:55+0000\n"
+"PO-Revision-Date: 2026-12-07 11:32+0000\n"
 "Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "abritorch/de/>\n"
@@ -25,15 +25,15 @@ msgstr "Verdunkeltes"
 
 #: torches.lua:5
 msgid "Blue"
-msgstr "Blaue"
+msgstr "Blaues"
 
 #: torches.lua:6
 msgid "Cyan"
-msgstr "Türkise"
+msgstr "Türkises"
 
 #: torches.lua:7
 msgid "Green"
-msgstr "Grüne"
+msgstr "Grünes"
 
 #: torches.lua:8
 msgid "Magenta"
@@ -49,11 +49,11 @@ msgstr "Lilanes"
 
 #: torches.lua:11
 msgid "Red"
-msgstr "Rote"
+msgstr "Rotes"
 
 #: torches.lua:12
 msgid "Yellow"
-msgstr "Gelbe"
+msgstr "Gelbes"
 
 #: torches.lua:13
 msgid "Frosted"
