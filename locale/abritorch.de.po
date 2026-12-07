@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-28 18:15-0500\n"
-"PO-Revision-Date: 2026-12-07 15:41+0000\n"
+"PO-Revision-Date: 2026-12-08 18:09+0000\n"
 "Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "abritorch/de/>\n"
@@ -57,7 +57,7 @@ msgstr "Gelbes"
 
 #: torches.lua:13
 msgid "Frosted"
-msgstr "Matt"
+msgstr "Mattes"
 
 #: torches.lua:23 torches.lua:59 torches.lua:97
 msgid "@1 Torch"
